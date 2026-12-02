@@ -1,0 +1,16 @@
+---
+status: canonical
+scope: company
+description: "How the workspace changed shape, by era"
+last-reviewed: 2026-09-11
+tags: [changelog, governance]
+related: []
+---
+
+# Changelog
+
+Changes to the FORM of the system: a rule, a folder, a door contract, a template, a skill, a routine, a hook, a check, a vocabulary, an SOP. Not events, those go to [[log.md]].
+
+**The test, one question: does this change what a future agent MUST do, or where something MUST live?** Yes lands here. No lands in [[log.md]] alone. Read this file as an outsider: it is the one that explains the evolution of the workspace to somebody who never saw the work.
+
+**A form change writes BOTH files, and they are not duplicates.** [[log.md]] says what was DONE, with its cost, its findings and its proofs. This file says what the workspace now IS. Neither carries the other's job, and one bundle holds the two together.
