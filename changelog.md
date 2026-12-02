@@ -14,3 +14,5 @@ Changes to the FORM of the system: a rule, a folder, a door contract, a template
 **The test, one question: does this change what a future agent MUST do, or where something MUST live?** Yes lands here. No lands in [[log.md]] alone. Read this file as an outsider: it is the one that explains the evolution of the workspace to somebody who never saw the work.
 
 **A form change writes BOTH files, and they are not duplicates.** [[log.md]] says what was DONE, with its cost, its findings and its proofs. This file says what the workspace now IS. Neither carries the other's job, and one bundle holds the two together.
+
+2026-12-02 | [skill] skills and their doors carried from gtm-brain 36d87d3, ticket 27 of GTM brains v1: the weekly learning-chain SOP, scrutinize, audit in three variants, list-build on Connections.csv, contact pages behind privacy_check.py, two new skills, sift and reconcile deleted -> [[.claude/sops/learning-chain.md]]
