@@ -15,4 +15,5 @@ Changes to the FORM of the system: a rule, a folder, a door contract, a template
 
 **A form change writes BOTH files, and they are not duplicates.** [[log.md]] says what was DONE, with its cost, its findings and its proofs. This file says what the workspace now IS. Neither carries the other's job, and one bundle holds the two together.
 
+2026-12-03 | [sop] [[.claude/sops/deal-chain.md]] section 6 names `call-mining` as the writer of objections and voice of customer, and `distil/learning` as what raises a lesson | from gtm-brain -> [[.claude/sops/learning-chain.md]]
 2026-12-02 | [skill] skills and their doors carried from gtm-brain 36d87d3, ticket 27 of GTM brains v1: the weekly learning-chain SOP, scrutinize, audit in three variants, list-build on Connections.csv, contact pages behind privacy_check.py, two new skills, sift and reconcile deleted -> [[.claude/sops/learning-chain.md]]
